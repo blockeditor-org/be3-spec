@@ -1,0 +1,45 @@
+## Index:
+
+- platform: if you develop an app greenfield for be3, what do you get for free?
+
+## Definitions:
+
+- be3 app: any app for be3, whether be-host-native, platform-native, etc.
+- be-host-native app: an app built natively for be-host
+- platform-native app: an app built natively for a specific platform: macOS/Windows/Linux/iOS/Android/Web/etc
+- be3 app SDK: a package for a programming language that helps you write be3 apps
+- be3 document: a live collaborative document
+- be3 document format: a module which is part of a be3 app which defines how its be3 documents behave. Typically composed of collaborative types. Ideally kept minimal, with complicated logic in the main be3 app.
+- SDK collaborative type: a composable helper provided by a be3 SDK for constructing complex document formats that get undo/redo, semantically good live collaboration, offline merges, fine-grained reactivity, list reordering, etc for free without custom code. A document format composed from an SDK's built-in collaborative types provide these for free, custom collaborative types need these implemented and depend on the implementer doing a good job.
+- Revision history: history of a document
+- A be3 document's references: Documents have a list of references to other documents, provided by the document format based on the opaque content of the document. Any document that an editor needs should be available in the editor's document's reference chain or via a settings document.
+- A be3 document's parent: Documents have a parent, which is a reference to another document or a root.
+- A be3 document's direct children: A and B are be3 documents. B is a direct child of A if A's references list contains B and B's parent is A.
+
+## Format:
+
+```
+## Title
+
+ID: () · When: (release name) · Certain: (yes | maybe)
+```
+
+### ID generation:
+
+```
+-join (1..6 | ForEach-Object { Get-Random -InputObject ([char[]]'abcdefghijklmnopqrstuvwxyz0123456789') }) | Set-Clipboard
+```
+
+### Rough release schedule:
+
+(in dependency order, any order beyond that)
+- user release
+- web release, depends on user release
+- iOS release, depends on user release
+- 3rd party apps, depends on user release
+- be-host-native apps, depends on 3rd party apps
+- platform-native apps, depends on 3rd party apps
+- backlog
+- pinenote
+- openxr windows
+- beui release
