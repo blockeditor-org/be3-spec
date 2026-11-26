@@ -41,3 +41,27 @@ beui.md              only if beui is meant to be a product of its own (VISION hi
                      at embedded Linux); otherwise its goals belong in quality/
 
 open-questions.md
+
+---
+
+Revision history versus version control
+
+I don't think you need to settle where they overlap before writing anything. There are three groups of entries.
+
+Ones that seem certain now:
+
+Revision history is automatic and covers every document. This is the one you already have.
+Version control is explicit and opt-in for a tree of documents. You make a repository on purpose. Nothing is versioned that way by accident.
+A worktree is an ordinary folder. It can be opened, shared and organized like any other, and apps don't know they're inside one.
+Merging is free with SDK types. Merging between branches or worktrees uses the same three-way merge as offline edits, so an app gets it with no version-control code. This would be "free with SDK types".
+Committing pins. The revisions a commit points at are never pruned. This ties in with ty60l5.
+Low learning cost. Someone who understands "save a copy" and "track changes" can use branches and worktrees without learning git's model. Be careful with this one, because it's the hardest to check.
+
+Open entries for the overlap you're unsure about:
+
+Inside a repository, is a document's history its own line of revisions, the commits it was part of, or both grouped together?
+In a worktree, does a document have its own history, or share history with the same document in other worktrees?
+Is there one diff and restore view for both, or two?
+Does committing replace pinning, or are they separate?
+
+A starting point for the overlap: revision history protects you without any action, and version control is for coordinating and naming states. If you write each feature's purpose that way, an overlap that does neither job is a candidate to drop. For example, a restore that ignores commits, or commits that duplicate pins.

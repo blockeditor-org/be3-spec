@@ -1,3 +1,5 @@
+Incomplete/WIP. This repo is the human-validated source of truth for what be3 should contain.
+
 ## Index:
 
 - platform: if you develop an app greenfield for be3, what do you get for free?
@@ -16,13 +18,20 @@
 - A be3 document's parent: Documents have a parent, which is a reference to another document or a root.
 - A be3 document's direct children: A and B are be3 documents. B is a direct child of A iff A's references list contains B and B's parent is A.
 - A be3 document's direct parent: A and B are be3 documents. B's direct parent is A iff A's references list contains B and B's parent is A. Note that if A's reference list does not contain B but B's parent is A, A is not B's direct parent.
+- A feature the platform provides for free: This requires no specific code or thought on the part of a developer unless they want to tune the behaviour. It is not about price.
+
+### TODO: apply these definitions and update existing ones:
+
+- be3 shell: the main app where you can access all your files, create files, manage things, etc. a third party app that is installed separately should let you store data without having any shell app installed, and migrate your data into your workspace if you later install a shell app.
+- be-host: the runtime that runs be-host-native apps, akin to an "operating system" for live collaborative apps.
+- be3: the platform
 
 ## Format:
 
 ```
 ## Title
 
-ID: () · When: (release name) · Certain: (yes | maybe)
+ID: % · When: % · Certain: % · Applies to: %
 ```
 
 ### ID generation:
@@ -30,6 +39,13 @@ ID: () · When: (release name) · Certain: (yes | maybe)
 ```
 -join (1..6 | ForEach-Object { Get-Random -InputObject ([char[]]'abcdefghijklmnopqrstuvwxyz0123456789') }) | Set-Clipboard
 ```
+
+### Certain:
+
+- yes
+- probably
+- maybe
+- no
 
 ### Rough release schedule:
 
@@ -48,3 +64,10 @@ ID: () · When: (release name) · Certain: (yes | maybe)
     - pinenote, depends on linux desktop
     - openxr windows
     - beui release
+
+### Applies to / free for
+
+- SDK collaborative types: data stored inside structures composed out of sdk-provided collaborative types
+- be3 documents: data stored within be3
+- be3 first party apps, and we recommend that 3rd party apps choose to adopt these but do not enforce it
+- be3 shell
