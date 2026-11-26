@@ -8,11 +8,11 @@ An app SDK provides helpers for composing complex types which are reasonably saf
 
 ID: 1udn1b · When: user release · Certain: yes
 
-With no connection you can open, edit, create, move, rename and delete documents, as long as you had opened them on this device before, or give time for them to be synchronized in the background. Everything syncs when the connection comes back. Being offline is shown, but never blocks you or asks you to wait. This behaviour can be configured, might not necessarily default on for all blocks to reduce storage usage (for example, this does not inhibit creating a photo storage system where only low quality copies are stored offline by default), non-lazy synchronization may be off by default, and company organizations may forcefully configure or disable it for their members.
+With no connection you can open, edit, create, move, rename and delete documents, as long as you had opened them on this device before, or give time for them to be synchronized in the background. Everything syncs when the connection comes back. Being offline is shown, but never blocks you or asks you to wait. This behaviour can be configured, might not necessarily default on for all documents to reduce storage usage (for example, this does not inhibit creating a photo storage system where only low quality copies are stored offline by default), non-lazy synchronization may be off by default, and company organizations may forcefully configure or disable it for their members.
 
 ## SDK collaborative type offline merges execute by 3-way diff, not by 2-way CRDT automerges
 
-ID: 7u9vqa · When: user release · Certain: mostly
+ID: 7u9vqa · When: user release · Certain: probably
 
 CRDT automerges can easily lead to accidental data loss, SDK collaborative types therefore do not use them for offline merges.
 
@@ -36,13 +36,19 @@ Note that these strings are examples, not exact messages to copy.
 
 All three versions stay in revision history for some time, so a wrong choice can be undone.
 
-## Apps may bring their own sync and keep the rest of the platform
+## Document formats may bypass SDK collaborative types, they are optional helpers. They may even store only a short link or nothing at all.
 
-ID: xwal0l · When: backlog · Certain: yes for bypassing the SDK, not necessarily for supporting CRDT & OT well
+ID: xwal0l · When: backlog · Certain: yes
 
-An app whose content is better as a CRDT, as operational transforms, or as a game's own netcode can bypass the SDK's collaborative types and the server's ordering. It still gets identity, sharing, organization, network tunneling, and, if it stores through be3, encryption and revision history.
+An app whose content is better as a game's own netcode can bypass the SDK's collaborative types and the server's ordering. It still gets identity, sharing, organization, network tunneling, and, if it stores through be3, encryption and revision history.
 
 For example, a game could choose to use be3 only to find other players and set up a connection.
+
+## Apps may bring their own sync and keep the rest of the platform
+
+ID: 5uaapr · When: backlog · Certain: maybe
+
+An app whose content is better as a CRDT, or as operational transforms may choose to represent it in that way. This only applies if it can be done in a clean way that naturally emerges as a property of the system, not if it requires three special cases for 'CRDT' / 'OT' / 'Online ordered operations + Offline 3-way merge'.
 
 ## Large documents never have to be loaded whole
 

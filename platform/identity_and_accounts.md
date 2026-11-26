@@ -14,4 +14,4 @@ A person or organization can host a be3 server themselves, including authenticat
 
 ID: vrpflu · When: user release · Certain: yes
 
-You may grant scoped access to AI agents or CLI tools by creating an agent account for them, which is a sub-account of your own account and requires explicitly granted access. (Open): Can you share a block with one of your agent accounts even if you don't have Manage permission on it?
+You may grant scoped access to AI agents or CLI tools by creating an agent account for them, which is a sub-account of your own account and requires explicitly granted access. (Open): Can you share a document with one of your agent accounts even if you don't have Manage permission on it?

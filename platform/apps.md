@@ -12,11 +12,11 @@ Installing an app, so that it shows up when making new documents and wherever el
 
 ## Installed apps are still well sandboxed
 
-ID: ko4jjn · When: backlog · Certain: yes
+ID: oqwxff · When: backlog · Certain: yes
 
 While it is a higher level of trust to install apps, apps should still be well sandboxed and it should be as safe or safer to install a mallicious app than it is to visit a mallicious website. Special care needs to be taken here.
 
-## be-host-native apps are installed as blocks
+## be-host-native apps are installed as documents
 
 ID: q9hr09 · When: 3rd party apps · Certain: yes
 
@@ -42,5 +42,5 @@ The file tree is not the only way to reach an app's documents. An app can offer 
 
 ID: miya9s · When: backlog · Certain: yes
 
-A third party's own product, with its own website and login, can be connected to a person's account and edit documents of its formats, wherever they are and on any server, without our involvement. The person can see and revoke each connection, and these connections show up in the share menus to relevant blocks.
+A third party's own product, with its own website and login, can be connected to a person's account and edit documents of its formats, wherever they are and on any server, without our involvement. The person can see and revoke each connection, and these connections show up in the share menus to relevant documents.
 

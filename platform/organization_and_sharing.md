@@ -32,7 +32,7 @@ ID: vwz7vp · When: user release · Certain: no
 
 Each level also implies the permissions given by every level below it:
 
-- Owner. Ownership may be transferred, the new owner must accept. Ownership of a top-level block decides who it bills to. Blocks within a tree bill based on the owner of their top-level block by following their direct parent chain.
+- Owner. Ownership may be transferred, the new owner must accept. Ownership of a top-level document decides who it bills to. Documents within a tree bill based on the owner of their top-level document by following their direct parent chain.
 - Manage: The server allows the client to share the document with other people. A client has the encryption keys needed to modify settings associated with the document.
 - Edit, or Host: A client has the encryption keys needed to modify the document's content, except a settings document associated with the document.
 - View: A client has the encryption keys needed to view the document's content, but does not have the encryption keys needed to write to the document.
@@ -42,7 +42,7 @@ Each level also implies the permissions given by every level below it:
 
 Each permission is granted to a full direct child tree (with the settings exception), and Knows Exists access is granted to all references of all direct children.
 
-It is unclear how to make this nicely extensible for the variety of permission needs an app may have. It is unclear how to make attached settings blocks less special.
+It is unclear how to make this nicely extensible for the variety of permission needs an app may have. It is unclear how to make attached settings documents less special.
 
 Note that a server may mangle data, or sometimes claim old data as accurate, but may not claim its own data as accurate. Offline-first clients should withstand this, but online-first clients can experience data loss.
 
@@ -50,7 +50,7 @@ Note that a server may mangle data, or sometimes claim old data as accurate, but
 
 ID: 3i2s2c · When: user release · Certain: yes
 
-When a member is removed from a document or workspace, they can't read any edit made after their removal, even if they kept a copy of the keys they had. The server also blocks them from accessing the encrypted document content, and 1st party UI blocks this too, though it is possible to bypass by saving the block in advance or using a modified client.
+When a member is removed from a document or workspace, they can't read any edit made after their removal, even if they kept a copy of the keys they had. The server also documents them from accessing the encrypted document content, and 1st party UI documents this too, though it is possible to bypass by saving the document in advance or using a modified client.
 
 ## Apps get easy access to presence
 

@@ -24,6 +24,6 @@ If you so desire, you may store a binary file in a text document, and any edits 
 
 ## It is difficult to make malformed UTF-8 by accident
 
-ID: fvkjbb · When: user release · Certain: yes
+ID: eogxmd · When: user release · Certain: yes
 
 Despite storing the text internally as binary data, a user interacting with the text editor should not feel this under regular circumstances. Their cursor shouldn't end up halfway through a codepoint unless they explicitly use an uncommon action that you can expect would do that, like 'move cursor left one byte'.

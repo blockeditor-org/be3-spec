@@ -47,6 +47,8 @@ ID: % · When: % · Certain: % · Applies to: %
 - maybe
 - no
 
+These have no formal definition.
+
 ### Rough release schedule:
 
 (in dependency order, any order beyond that)

@@ -2,7 +2,7 @@
 
 ID: ft1uxx · When: user release · Certain: yes
 
-A be3 app which provides a document format gets revision history for free. Revision history is opt-out, not opt-in. Revision history adds low runtime overhead but does cost file size. Some blocks with sensitive history may want to limit maximum history duration or opt out.
+A be3 app which provides a document format gets revision history for free. Revision history is opt-out, not opt-in. Revision history adds low runtime overhead but does cost file size. Some documents with sensitive history may want to limit maximum history duration or opt out.
 
 ## Revision history is pruned exponentially
 
